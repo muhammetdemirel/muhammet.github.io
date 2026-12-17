@@ -1,0 +1,3 @@
+@tailwind base;@tailwind components;@tailwind utilities;@layer components{.wrap{@apply mx-auto w-full max-w-6xl px-5}.title{@apply font-display text-4xl md:text-6xl}.btn{@apply inline-block rounded-full bg-gold px-7 py-3 font-semibold text-night hover:bg-white}}
+.font-display{font-weight:800;letter-spacing:-.035em}body{font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+header{transition:transform .45s cubic-bezier(.4,0,.2,1)}header.is-hidden{transform:translateY(-200%)}
