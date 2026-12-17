@@ -1,46 +1,119 @@
 /* Taş kartları: derinlik, beliren içerik ve sıra numarası */
-#urunler article { transform-origin: 50% 0; }
+#quartz article,
+#traverten article,
+#mermer article {
+  transform-origin: 50% 0;
+}
 
 /* Alttaki kart yenisi gelirken kararır */
-#urunler article::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: #0e1012; opacity: var(--dim, 0);
+#quartz article::after,
+#traverten article::after,
+#mermer article::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: #0e1012;
+  opacity: var(--dim, 0);
 }
 
 /* Kart ekrana gelince bilgiler sırayla yükselir */
-#urunler article > div > div > * {
-  opacity: 0; transform: translateY(32px);
+#quartz article > div > div > *,
+#traverten article > div > div > *,
+#mermer article > div > div > * {
+  opacity: 0;
+  transform: translateY(32px);
   transition: opacity .6s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
 }
-#urunler article.in-view > div > div > * { opacity: 1; transform: none; }
-#urunler article.in-view > div > div > :nth-child(3) { transition-delay: .08s; }
-#urunler article.in-view > div > div > :nth-child(4) { transition-delay: .16s; }
-#urunler article.in-view > div > div > :nth-child(5) { transition-delay: .24s; }
 
-.card-count {
-  position: absolute; top: 1.25rem; right: 1.25rem; z-index: 1;
-  padding: .4rem 1rem; border-radius: 99px; font-size: .875rem; font-weight: 600;
-  background: rgb(14 16 18 / .65); border: 1px solid rgb(255 255 255 / .2);
+#quartz article.in-view > div > div > *,
+#traverten article.in-view > div > div > *,
+#mermer article.in-view > div > div > * {
+  opacity: 1;
+  transform: none;
 }
 
+#quartz article.in-view > div > div > :nth-child(3),
+#traverten article.in-view > div > div > :nth-child(3),
+#mermer article.in-view > div > div > :nth-child(3) {
+  transition-delay: .08s;
+}
+
+#quartz article.in-view > div > div > :nth-child(4),
+#traverten article.in-view > div > div > :nth-child(4),
+#mermer article.in-view > div > div > :nth-child(4) {
+  transition-delay: .16s;
+}
+
+#quartz article.in-view > div > div > :nth-child(5),
+#traverten article.in-view > div > div > :nth-child(5),
+#mermer article.in-view > div > div > :nth-child(5) {
+  transition-delay: .24s;
+}
+
+.card-count {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  z-index: 1;
+  padding: .4rem 1rem;
+  border-radius: 99px;
+  font-size: .875rem;
+  font-weight: 600;
+  background: rgb(14 16 18 / .65);
+  border: 1px solid rgb(255 255 255 / .2);
+}
+
+/* Hareket azaltma tercihi */
 @media (prefers-reduced-motion: reduce) {
-  #urunler article > div > div > * { opacity: 1; transform: none; transition: none; }
+  #quartz article > div > div > *,
+  #traverten article > div > div > *,
+  #mermer article > div > div > * {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 /* Yerine oturan kart bir süre tam görünür, yenisi sonra gelir */
-#urunler article { margin-bottom: 0 !important; }
-#urunler article + article { margin-top: 50svh; }
+#quartz article,
+#traverten article,
+#mermer article {
+  margin-bottom: 0 !important;
+}
+
+#quartz article + article,
+#traverten article + article,
+#mermer article + article {
+  margin-top: 50svh;
+}
 
 /* Bilgi kutusu ortada durur, alttan gelen kart onu hemen kapatmaz */
-#urunler article > div { align-items: center; }
+#quartz article > div,
+#traverten article > div,
+#mermer article > div {
+  align-items: center;
+}
 
 @media (max-height: 600px) {
-  #urunler article + article { margin-top: 1rem; }
+  #quartz article + article,
+  #traverten article + article,
+  #mermer article + article {
+    margin-top: 1rem;
+  }
 }
 
 /* Performans: kartlarda ağır bulanıklık ve gölge yok */
-#urunler article { box-shadow: none; }
-#urunler article > div > div {
-  -webkit-backdrop-filter: none; backdrop-filter: none;
+#quartz article,
+#traverten article,
+#mermer article {
+  box-shadow: none;
+}
+
+#quartz article > div > div,
+#traverten article > div > div,
+#mermer article > div > div {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
   background: rgb(14 16 18 / .88);
 }

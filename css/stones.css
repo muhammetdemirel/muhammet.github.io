@@ -23,15 +23,37 @@
 .grado23 { background: #444 url(../images/stones/grado23.webp) center / cover; }
 .grado24 { background: #444 url(../images/stones/grado24.webp) center / cover; }
 
+.traverten1 { background: #444 url(../images/stones/traverten1.webp) center / cover; }
+
+.mermer1 { background: #444 url(../images/stones/mermer1.webp) center / cover; }
+.mermer2 { background: #444 url(../images/stones/mermer2.webp) center / cover; }
+
 .footer-bg {
   background: #444 url(../images/stones/grado11.webp) center / cover;
 }
 
 /* Ekranda tek kart: yeni kart alttan gelip öncekinin tam üstüne oturur */
-#urunler article { top: 100px !important; height: calc(100svh - 116px); }
-#urunler article > div { height: 100%; min-height: 0; }
+#quartz article,
+#traverten article,
+#mermer article {
+  top: 100px !important;
+  height: calc(100svh - 116px);
+}
+
+#quartz article > div,
+#traverten article > div,
+#mermer article > div {
+  height: 100%;
+  min-height: 0;
+}
 
 /* Çok alçak ekranlarda (yatay telefon) kartlar normal akışta kalır */
 @media (max-height: 600px) {
-  #urunler article { position: relative; top: 0 !important; height: auto; }
+  #quartz article,
+  #traverten article,
+  #mermer article {
+    position: relative;
+    top: 0 !important;
+    height: auto;
+  }
 }
