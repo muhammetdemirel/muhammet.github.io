@@ -1,15 +1,37 @@
-.s0 {
-  background: #444 url(../images/stones/afyon-white.webp) center / cover;
+.grado1 { background: #444 url(../images/stones/grado1.webp) center / cover; }
+.grado2 { background: #444 url(../images/stones/grado2.webp) center / cover; }
+.grado3 { background: #444 url(../images/stones/grado3.webp) center / cover; }
+.grado4 { background: #444 url(../images/stones/grado4.webp) center / cover; }
+.grado5 { background: #444 url(../images/stones/grado5.webp) center / cover; }
+.grado6 { background: #444 url(../images/stones/grado6.webp) center / cover; }
+.grado7 { background: #444 url(../images/stones/grado7.webp) center / cover; }
+.grado8 { background: #444 url(../images/stones/grado8.webp) center / cover; }
+.grado9 { background: #444 url(../images/stones/grado9.webp) center / cover; }
+.grado10 { background: #444 url(../images/stones/grado10.webp) center / cover; }
+.grado11 { background: #444 url(../images/stones/grado11.webp) center / cover; }
+.grado12 { background: #444 url(../images/stones/grado12.webp) center / cover; }
+.grado13 { background: #444 url(../images/stones/grado13.webp) center / cover; }
+.grado14 { background: #444 url(../images/stones/grado14.webp) center / cover; }
+.grado15 { background: #444 url(../images/stones/grado15.webp) center / cover; }
+.grado16 { background: #444 url(../images/stones/grado16.webp) center / cover; }
+.grado17 { background: #444 url(../images/stones/grado17.webp) center / cover; }
+.grado18 { background: #444 url(../images/stones/grado18.webp) center / cover; }
+.grado19 { background: #444 url(../images/stones/grado19.webp) center / cover; }
+.grado20 { background: #444 url(../images/stones/grado20.webp) center / cover; }
+.grado21 { background: #444 url(../images/stones/grado21.webp) center / cover; }
+.grado22 { background: #444 url(../images/stones/grado22.webp) center / cover; }
+.grado23 { background: #444 url(../images/stones/grado23.webp) center / cover; }
+.grado24 { background: #444 url(../images/stones/grado24.webp) center / cover; }
+
+.footer-bg {
+  background: #444 url(../images/stones/grado11.webp) center / cover;
 }
 
-.s1 {
-  background: #444 url(../images/stones/travertine.webp) center / cover;
-}
+/* Ekranda tek kart: yeni kart alttan gelip öncekinin tam üstüne oturur */
+#urunler article { top: 100px !important; height: calc(100svh - 116px); }
+#urunler article > div { height: 100%; min-height: 0; }
 
-.s2 {
-  background: #444 url(../images/stones/black-galaxy.webp) center / cover;
-}
-
-.s3 {
-  background: #444 url(../images/stones/green-marble.webp) center / cover;
+/* Çok alçak ekranlarda (yatay telefon) kartlar normal akışta kalır */
+@media (max-height: 600px) {
+  #urunler article { position: relative; top: 0 !important; height: auto; }
 }
